@@ -10,7 +10,7 @@ You can create a single issue that relates to one of the categories below and us
 - `chore: <Title of Issue>`
 
 ## Issue Labels
-When creating an issue, developers should add the relevant labels, such as the current sprint and which project the issue is for (Belinda’s Closet or NSC Events). This is important so that the issue shows up on the Kanban board for the correct project.
+When creating an issue, developers should add the relevant labels, such as the current sprint and which project this issue is for. This is important so the problem shows up on the Kanban board for the correct project.
 
 <img width="211" alt="Screenshot 2024-01-11 213321" src="https://github.com/SeattleColleges/belindas-closet/assets/77591083/b817ba0f-c9f3-48a4-bfbd-466809f23981">
 
