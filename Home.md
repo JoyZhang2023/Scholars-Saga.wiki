@@ -1,16 +1,16 @@
 Welcome to the Scholars-Saga wiki!
 
 ## Development
-* [Issue Naming Convention](https://github.com/SeattleColleges/belindas-closet/wiki/Issue-Naming-Convention)
-* [Git Branch Naming Convention](https://github.com/SeattleColleges/belindas-closet/wiki/Development#git-branch-naming-convention)
-* [Pull Request Guidelines](https://github.com/SeattleColleges/belindas-closet/wiki/Push-Pull-Request-Guidelines)
+* [Issue Naming Convention](https://github.com/LilithLucifer3x6/Scholars-Saga/wiki/Issue-Naming-Convention)
+* [Git Branch Naming Convention](https://github.com/LilithLucifer3x6/Scholars-Saga/wiki/Development#git-branch-naming-convention)
+* [Pull Request Guidelines](https://github.com/LilithLucifer3x6/Scholars-Saga/wiki/Push-Pull-Request-Guidelines)
 
 ### Git Branching Strategy
 ![GitHub Flow Branching Strategy](https://github.com/SeattleColleges/nsc-events-nestjs/assets/64063020/7d0c5f68-20b2-4252-a196-8771e7380f03)
 [GitHub Flow Branching Strategy.pdf](https://github.com/SeattleColleges/nsc-events-nestjs/files/12754710/GitHub.Flow.Branching.Strategy.pdf)
 
 ## Purpose
-The repository hosts a NextJS application designed to manage clothing products (often referred to as products) for Belinda's Closet a student resource at North Seattle College for finding clothing for interviews.
+The repository hosts a NextJS application designed to manage clothing products (often referred to as products) for Scholar's Saga a student and professional resource for college campuses to manage their educational planning and student resources.
 
 ## Modules
 - **Product Module**: Manages all product-related functionalities.
@@ -21,4 +21,4 @@ The repository hosts a NextJS application designed to manage clothing products (
 Built using NextJS and React, the application leverages TypeScript and follows RESTful API principles.
 
 ## Collaboration
-The repository is open for contributions and aims to be a collaborative effort among students and faculty.
+The repository is open for contributions and aims to be a collaborative effort among students and mentors.
